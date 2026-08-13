@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Competition artifacts
+replay.json
+replays/
+logs/
+submission.tar.gz
+*.zip

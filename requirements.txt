@@ -1,0 +1,12 @@
+# Kaggriculture — direct dependencies only.
+# Transitive deps (numpy, pandas, jax, gymnasium, transformers, ...) are resolved
+# by pip so each platform gets its own correct wheels. Do not pin them here.
+
+# Competition environment + CLI
+kaggle-environments==1.32.6
+kaggle==2.2.4
+
+# Notebook tooling
+ipykernel==7.3.0
+jupyterlab==4.6.3
+jupytext==1.19.5
